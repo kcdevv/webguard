@@ -1,0 +1,4 @@
+.env
+pnpm*
+node_modules/
+uploads/
